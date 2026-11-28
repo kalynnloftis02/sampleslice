@@ -3,8 +3,8 @@
 Clone the repository and install its locked dependencies:
 
 ```sh
-git clone https://github.com/cole7jacobs/restaurant-simulation-app-trial-run.git
-cd restaurant-simulation-app-trial-run
+git clone https://github.com/kalynnloftis02/sampleslice.git
+cd sampleslice
 npm ci
 npm run db:init
 ```
