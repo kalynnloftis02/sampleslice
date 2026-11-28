@@ -124,8 +124,8 @@ The tracked hosted configuration and [hosted presentation notes](docs/hosted-pre
 Use Node.js 20 or later and npm. The repository includes Wrangler as a development dependency. Clone, install the lockfile, initialize **local** D1, and build the asset directory:
 
 ```bash
-git clone https://github.com/cole7jacobs/restaurant-simulation-app-trial-run.git
-cd restaurant-simulation-app-trial-run
+git clone https://github.com/kalynnloftis02/sampleslice.git
+cd sampleslice
 npm ci
 npm run db:init
 npm run build
