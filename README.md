@@ -20,6 +20,8 @@ SampleSlice is a full-stack application for managing an educational restaurant b
 
 ## Team
 
+These roles are general guidelines, not strict assignments; teammates contributed across areas and coordinated changes that crossed feature boundaries.
+
 | Member | Role |
 | --- | --- |
 | Kylie LaCaze | Student Results Dashboard: connecting the student page to imported team results, with loading, empty, and error states. |
