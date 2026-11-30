@@ -6,6 +6,7 @@ SampleSlice is a full-stack application for managing an educational restaurant b
 
 **The FORTRAN program is external. SampleSlice does not run it or calculate simulation outcomes.** It generates files in the application's approved format and imports supported output; acceptance by a particular FORTRAN executable has not been established.
 
+- [Team](#team)
 - [Architecture and design](#architecture-and-design)
 - [Application workflows](#application-workflows)
 - [Public Demo Mode](#public-demo-mode)
@@ -16,6 +17,16 @@ SampleSlice is a full-stack application for managing an educational restaurant b
 - [Testing and quality assurance](#testing-and-quality-assurance)
 - [Limitations and future work](#limitations-and-future-work)
 - [Collaboration and AI guidelines](#collaboration-and-ai-guidelines)
+
+## Team
+
+| Member | Role |
+| --- | --- |
+| Kylie LaCaze | Student Results Dashboard: connecting the student page to imported team results, with loading, empty, and error states. |
+| Sarah Reid | User interface and responsiveness: pages and shared components across screen sizes, and accessibility. |
+| Kalynn Loftis | Relational schema, data dictionary, and database integrity and validation: constraints, migrations, data relationships, and validation tests. |
+| Tahj Foster | Professor tools: submission review, RFI export, and results import workflows. |
+| Cole Jacobs | Integration, testing, GitHub collaboration, and deployment. |
 
 ## Architecture and design
 
