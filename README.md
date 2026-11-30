@@ -20,7 +20,7 @@ SampleSlice is a full-stack application for managing an educational restaurant b
 
 ## Team
 
-These roles are general guidelines, not strict assignments; teammates contributed across areas and coordinated changes that crossed feature boundaries.
+These assignments are suggested ownership, not restrictions. Coordinate changes that cross feature boundaries.
 
 | Member | Role |
 | --- | --- |
